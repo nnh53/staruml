@@ -16,7 +16,12 @@ This workspace contains multiple Model Context Protocol (MCP) servers for contro
 
 ## Getting Started & Commands
 
-You can run these commands from the root directory:
+To see a list of all available tasks, run:
+```bash
+task
+```
+
+Or run the specific commands below from the root directory:
 
 ### 1. Install Dependencies
 Installs `npm` dependencies for all sub-repositories (including the core library) in the correct order:
@@ -28,8 +33,6 @@ task install
 Compiles the TypeScript code to JavaScript (`dist/` directory) for all projects:
 ```bash
 task build
-# or simply:
-task
 ```
 
 ### 3. Cleanup All Files

@@ -2,9 +2,9 @@ version: "3"
 
 tasks:
   default:
-    desc: Build all repositories dynamically (core first, then others)
+    desc: List all available tasks
     cmds:
-      - task: build
+      - task --list
 
   install:
     desc: Install dependencies for all sub-repositories dynamically
