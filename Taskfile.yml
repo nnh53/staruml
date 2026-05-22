@@ -1,0 +1,28 @@
+version: "3"
+
+tasks:
+  default:
+    desc: Build all repositories dynamically (core first, then others)
+    cmds:
+      - task: build
+
+  install:
+    desc: Install dependencies for all sub-repositories dynamically
+    cmds:
+      - node build.js install
+
+  build:
+    desc: Build all sub-repositories dynamically (core first, then others)
+    cmds:
+      - node build.js build
+
+  clean:
+    desc: Interactively delete node_modules (via npkill) and delete all dist/ folders
+    cmds:
+      - npx npkill
+      - node build.js clean-dist
+
+  pull:
+    desc: Run git pull on all sub-repositories
+    cmds:
+      - node build.js pull

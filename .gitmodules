@@ -1,0 +1,24 @@
+[submodule "staruml-controller-activity-mcp"]
+	path = staruml-controller-activity-mcp
+	url = https://github.com/pontasan/staruml-controller-activity-mcp.git
+[submodule "staruml-controller-c4-mcp"]
+	path = staruml-controller-c4-mcp
+	url = https://github.com/pontasan/staruml-controller-c4-mcp.git
+[submodule "staruml-controller-erd-mcp"]
+	path = staruml-controller-erd-mcp
+	url = https://github.com/pontasan/staruml-controller-erd-mcp.git
+[submodule "staruml-controller-mcp-core"]
+	path = staruml-controller-mcp-core
+	url = https://github.com/pontasan/staruml-controller-mcp-core.git
+[submodule "staruml-controller-overview-mcp"]
+	path = staruml-controller-overview-mcp
+	url = https://github.com/pontasan/staruml-controller-overview-mcp.git
+[submodule "staruml-controller-statemachine-mcp"]
+	path = staruml-controller-statemachine-mcp
+	url = https://github.com/pontasan/staruml-controller-statemachine-mcp.git
+[submodule "staruml-controller-usecase-mcp"]
+	path = staruml-controller-usecase-mcp
+	url = https://github.com/pontasan/staruml-controller-usecase-mcp.git
+[submodule "staruml-controller-wireframe-mcp"]
+	path = staruml-controller-wireframe-mcp
+	url = https://github.com/pontasan/staruml-controller-wireframe-mcp.git
